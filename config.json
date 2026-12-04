@@ -1,0 +1,13 @@
+{
+  "min_verdict": "GOOD",
+  "require_confirmed_247": false,
+  "grace_runs_247": 2,
+  "grace_runs_other": 1,
+  "max_error_ratio": 0.5,
+  "empty_runs_before_publish": 2,
+  "deep_workers": 8,
+  "scan_workers_python": 24,
+  "rust_concurrency": 48,
+  "rust_timeout_s": 1500,
+  "history_keep": 200
+}

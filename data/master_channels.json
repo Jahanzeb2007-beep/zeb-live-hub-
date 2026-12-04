@@ -1,0 +1,23 @@
+{
+  "note": "MASTER LIST. Put EVERY channel of the world here, once. The engine never edits this file.",
+  "channels": [
+    {
+      "name": "Kids Land Official",
+      "url": "https://www.youtube.com/@KidsLandOfficial",
+      "country": "Other",
+      "category": "Kids"
+    },
+    {
+      "name": "Urdu Fairy Tales",
+      "url": "https://www.youtube.com/@urdufairytales",
+      "country": "Other",
+      "category": "Music"
+    },
+    {
+      "name": "Kids Tv Urdu",
+      "url": "https://www.youtube.com/@kidstvurdunazamforkids",
+      "country": "Other",
+      "category": "Kids"
+    }
+  ]
+}

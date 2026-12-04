@@ -1,0 +1,66 @@
+name: Auto Unzip (Live Hub)
+
+# Put this file at: .github/workflows/unzip.yml   (create it by hand: Add file > Create new file)
+# Then upload live-hub.zip to the repo root. It unzips itself automatically.
+# If the zip is already uploaded: Actions > "Auto Unzip (Live Hub)" > Run workflow.
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '*.zip'
+
+permissions:
+  contents: write
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Unzip every zip in the repo root and merge it into place
+        run: |
+          set -e
+          shopt -s nullglob
+          zips=(./*.zip)
+          [ ${#zips[@]} -gt 0 ] || { echo "No .zip file found in the repo root."; exit 1; }
+          for z in "${zips[@]}"; do
+            echo "== unzipping $z"
+            tmp=$(mktemp -d)
+            unzip -o -q "$z" -d "$tmp"
+            # if the zip has ONE wrapper folder, go inside it
+            src="$tmp"
+            if [ "$(ls -A "$tmp" | wc -l)" -eq 1 ] && [ -d "$tmp/$(ls -A "$tmp")" ]; then
+              src="$tmp/$(ls -A "$tmp")"
+            fi
+            # GitHub does not let a workflow add/change workflow files (token limit).
+            # Keep a copy as a .txt so you can rename it by hand (see below).
+            if [ -f "$src/.github/workflows/hourly.yml" ]; then
+              cp "$src/.github/workflows/hourly.yml" ./hourly.yml.txt
+            fi
+            rm -rf "$src/.github/workflows"
+            cp -a "$src"/. .
+            rm -rf "$tmp" "$z"
+          done
+
+      - name: Verify the Live Hub files are in the right places
+        run: |
+          missing=0
+          for f in config.json data/master_channels.json engine/live_engine.py engine/embed_core.py scanner/Cargo.toml scanner/src/main.rs; do
+            if [ -f "$f" ]; then echo "ok   $f"; else echo "::error::missing $f"; missing=1; fi
+          done
+          mkdir -p state data
+          [ "$missing" -eq 0 ] || exit 1
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Auto unzip live-hub" || { echo "nothing to commit"; exit 0; }
+          git push
+          

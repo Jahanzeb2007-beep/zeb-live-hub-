@@ -17,9 +17,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -36,15 +36,30 @@ jobs:
       - name: Run engine
         run: python engine/live_engine.py
 
-      - name: Commit results
+      - name: Commit results (safe - retries if another run pushed first)
         run: |
           git config user.name "live-bot"
           git config user.email "live-bot@users.noreply.github.com"
-          git add data/live_now.json data/status.json state
-          if git diff --cached --quiet; then
-            echo "nothing to commit"
-          else
+          rm -rf /tmp/keep && mkdir -p /tmp/keep
+          cp data/live_now.json data/status.json /tmp/keep/
+          cp -r state /tmp/keep/state
+          for i in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            cp /tmp/keep/live_now.json /tmp/keep/status.json data/
+            mkdir -p state
+            cp -r /tmp/keep/state/. state/
+            git add data/live_now.json data/status.json state
+            if git diff --cached --quiet; then
+              echo "nothing to commit"
+              exit 0
+            fi
             git commit -m "live update $(date -u +%Y-%m-%dT%H:%MZ)"
-            git pull --rebase --autostash || true
-            git push
-          fi
+            if git push origin HEAD:main; then
+              echo "pushed"
+              exit 0
+            fi
+            echo "push failed, retrying ($i)"
+            sleep 6
+          done
+          exit 1

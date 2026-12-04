@@ -2,7 +2,7 @@ name: Hourly live check
 
 on:
   schedule:
-    - cron: "7 * * * *"      # every hour at minute 07 (UTC). GitHub may delay it 5-15 min.
+    - cron: "7,37 * * * *"   # every 30 minutes (minute 07 and 37, UTC). GitHub may delay it 5-15 min.
   workflow_dispatch:          # lets you press "Run workflow" manually
 
 permissions:
@@ -15,7 +15,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v5
 

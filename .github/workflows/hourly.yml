@@ -2,7 +2,10 @@ name: Hourly live check
 
 on:
   schedule:
-    - cron: "7,37 * * * *"   # every 30 minutes (minute 07 and 37, UTC). GitHub may delay it 5-15 min.
+    # Every 30 minutes at quiet minutes (17 and 47, UTC). GitHub often skips or delays busy minutes
+    # like :00 and :07; a second pair below gives it another chance if one run is dropped.
+    - cron: "17,47 * * * *"
+    - cron: "2,32 * * * *"
   workflow_dispatch:          # lets you press "Run workflow" manually
 
 permissions:

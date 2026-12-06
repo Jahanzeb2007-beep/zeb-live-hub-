@@ -1,20 +1,86 @@
 {
  "channels": {
   "https://www.youtube.com/@KidsLandOfficial": {
-   "vis": false,
-   "miss": 13
+   "vis": true,
+   "miss": 0,
+   "last_live": "2026-12-06T19:22:33Z",
+   "item": {
+    "name": "Kids Land Official",
+    "url": "https://www.youtube.com/@KidsLandOfficial",
+    "channel_id": "UCZMKZS3L9GfhcFkMyBRoVFg",
+    "video_id": "vhV12T49Cgw",
+    "embed_url": "https://www.youtube.com/embed/live_stream?channel=UCZMKZS3L9GfhcFkMyBRoVFg",
+    "embed_url_direct": "https://www.youtube.com/embed/vhV12T49Cgw",
+    "type": "channel",
+    "verdict": "GOOD",
+    "score": 82,
+    "live_hours": 29.3,
+    "h247": "no",
+    "uptime_pct": 7.1,
+    "subscribers": 22700000,
+    "verified": true,
+    "last_live_check": "2026-12-06T19:22:33Z",
+    "blocked_in": [
+     "XK"
+    ],
+    "category": "Kids"
+   }
   },
   "https://www.youtube.com/@urdufairytales": {
-   "vis": false,
-   "miss": 13
+   "vis": true,
+   "miss": 0,
+   "last_live": "2026-12-06T19:22:33Z",
+   "item": {
+    "name": "Urdu Fairy Tales",
+    "url": "https://www.youtube.com/@urdufairytales",
+    "channel_id": "UCJ5djr7ssnILE9zHQtb0-9g",
+    "video_id": "4yxb3MPwPKQ",
+    "embed_url": "https://www.youtube.com/embed/live_stream?channel=UCJ5djr7ssnILE9zHQtb0-9g",
+    "embed_url_direct": "https://www.youtube.com/embed/4yxb3MPwPKQ",
+    "type": "channel",
+    "verdict": "GOOD",
+    "score": 87,
+    "live_hours": 1300.7,
+    "h247": "no",
+    "uptime_pct": 7.1,
+    "subscribers": 3770000,
+    "verified": true,
+    "last_live_check": "2026-12-06T19:22:33Z",
+    "blocked_in": [
+     "XK"
+    ],
+    "category": "Music"
+   }
   },
   "https://www.youtube.com/@kidstvurdunazamforkids": {
-   "vis": false,
-   "miss": 13
+   "vis": true,
+   "miss": 0,
+   "last_live": "2026-12-06T19:22:33Z",
+   "item": {
+    "name": "Kids Tv Urdu",
+    "url": "https://www.youtube.com/@kidstvurdunazamforkids",
+    "channel_id": "UCbjJxGcibjUAnDGRiIuFNyA",
+    "video_id": "M-veAskxU1I",
+    "embed_url": "https://www.youtube.com/embed/live_stream?channel=UCbjJxGcibjUAnDGRiIuFNyA",
+    "embed_url_direct": "https://www.youtube.com/embed/M-veAskxU1I",
+    "type": "channel",
+    "verdict": "GOOD",
+    "score": 82,
+    "live_hours": 56.4,
+    "h247": "no",
+    "uptime_pct": 7.1,
+    "subscribers": 2770000,
+    "verified": true,
+    "last_live_check": "2026-12-06T19:22:33Z",
+    "blocked_in": [
+     "XK"
+    ],
+    "category": "Kids"
+   }
   }
  },
  "meta": {
   "empty_streak": 0,
-  "last_publish": "2026-12-06T19:05:15Z"
+  "last_publish": "2026-12-06T19:22:33Z"
  }
 }

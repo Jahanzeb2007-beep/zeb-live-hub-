@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-06T19:05:15Z",
+ "generated_at": "2026-12-06T19:22:33Z",
  "scanner": "rust",
  "master_total": 3,
- "live_found": 0,
+ "live_found": 3,
  "scan_errors": 0,
- "published": 0,
+ "published": 3,
  "stale": false,
  "notes": [],
  "rejected": [],
- "seconds": 0.8
+ "seconds": 1.8
 }

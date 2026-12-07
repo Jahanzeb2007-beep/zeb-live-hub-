@@ -1,13 +1,12 @@
 {
- "generated_at": "2026-12-07T01:25:40Z",
+ "generated_at": "2026-12-07T01:30:47Z",
  "scanner": "rust",
  "master_total": 3,
  "live_found": 0,
  "scan_errors": 0,
- "published": 3,
- "stale": true,
- "notes": [
-  "Nothing live this run - kept previous file (run 1 of 2)."
- ],
- "rejected": []
+ "published": 0,
+ "stale": false,
+ "notes": [],
+ "rejected": [],
+ "seconds": 1.0
 }

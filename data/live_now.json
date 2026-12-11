@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T04:29:41Z",
+ "generated_at": "2026-12-11T21:15:39Z",
  "valid_for_minutes": 90,
  "note": "Auto-generated every hour. Show only these. Hide a channel if the user's country is in 'blocked_in', or if 'available_in' exists and the country is not in it.",
  "total_channels": 0,

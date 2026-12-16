@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T21:33:01Z",
+ "generated_at": "2026-12-16T21:49:37Z",
  "scanner": "rust",
  "master_total": 3,
  "live_found": 0,
@@ -8,5 +8,5 @@
  "stale": false,
  "notes": [],
  "rejected": [],
- "seconds": 1.0
+ "seconds": 0.6
 }

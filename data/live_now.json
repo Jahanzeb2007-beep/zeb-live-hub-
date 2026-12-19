@@ -1,76 +1,7 @@
 {
- "generated_at": "2026-12-19T05:47:07Z",
+ "generated_at": "2026-12-19T11:35:00Z",
  "valid_for_minutes": 90,
  "note": "Auto-generated every hour. Show only these. Hide a channel if the user's country is in 'blocked_in', or if 'available_in' exists and the country is not in it.",
- "total_channels": 3,
- "countries": [
-  {
-   "country": "Other",
-   "channels": [
-    {
-     "name": "Urdu Fairy Tales",
-     "url": "https://www.youtube.com/@urdufairytales",
-     "channel_id": "UCJ5djr7ssnILE9zHQtb0-9g",
-     "video_id": "4yxb3MPwPKQ",
-     "embed_url": "https://www.youtube.com/embed/live_stream?channel=UCJ5djr7ssnILE9zHQtb0-9g",
-     "embed_url_direct": "https://www.youtube.com/embed/4yxb3MPwPKQ",
-     "type": "channel",
-     "verdict": "GOOD",
-     "score": 87,
-     "live_hours": 1599.2,
-     "h247": "no",
-     "uptime_pct": 2.8,
-     "subscribers": 3770000,
-     "verified": true,
-     "last_live_check": "2026-12-19T05:47:07Z",
-     "blocked_in": [
-      "XK"
-     ],
-     "category": "Music"
-    },
-    {
-     "name": "Kids Land Official",
-     "url": "https://www.youtube.com/@KidsLandOfficial",
-     "channel_id": "UCZMKZS3L9GfhcFkMyBRoVFg",
-     "video_id": "aeJdYkUvQ6k",
-     "embed_url": "https://www.youtube.com/embed/live_stream?channel=UCZMKZS3L9GfhcFkMyBRoVFg",
-     "embed_url_direct": "https://www.youtube.com/embed/aeJdYkUvQ6k",
-     "type": "channel",
-     "verdict": "GOOD",
-     "score": 82,
-     "live_hours": 86.8,
-     "h247": "no",
-     "uptime_pct": 2.8,
-     "subscribers": 22700000,
-     "verified": true,
-     "last_live_check": "2026-12-19T05:47:07Z",
-     "blocked_in": [
-      "XK"
-     ],
-     "category": "Kids"
-    },
-    {
-     "name": "Kids Tv Urdu",
-     "url": "https://www.youtube.com/@kidstvurdunazamforkids",
-     "channel_id": "UCbjJxGcibjUAnDGRiIuFNyA",
-     "video_id": "JGKDrsBvLKE",
-     "embed_url": "https://www.youtube.com/embed/live_stream?channel=UCbjJxGcibjUAnDGRiIuFNyA",
-     "embed_url_direct": "https://www.youtube.com/embed/JGKDrsBvLKE",
-     "type": "channel",
-     "verdict": "GOOD",
-     "score": 74,
-     "live_hours": 22.8,
-     "h247": "no",
-     "uptime_pct": 2.8,
-     "subscribers": 2760000,
-     "verified": true,
-     "last_live_check": "2026-12-19T05:47:07Z",
-     "blocked_in": [
-      "XK"
-     ],
-     "category": "Kids"
-    }
-   ]
-  }
- ]
+ "total_channels": 0,
+ "countries": []
 }
